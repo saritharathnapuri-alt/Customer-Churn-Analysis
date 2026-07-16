@@ -139,6 +139,22 @@ This project demonstrates how customer churn data can be transformed into meanin
 - Business Insight Generation
 
 ---
+# Customer-Churn-Analysis
+
+Customer Churn Prediction  using Python, SQL and Machine Learning
+
+## Key Insights
+- Churn Rate: 28.6%
+- Revenue Loss: 18%
+- Most Affected: Karnataka, Basic Plan
+
+## Visualizations
+![Monthly Churn Trend](Monthly Churn Trend.png)
+![Churn Rate By State](Churn Rate By State.png)
+![% of churns](% of churns.png)
+
+## Tech Stack
+Python | Pandas | Scikit-learn | SQL | Matplotlib | Seaborn
 
 ## 👩‍💻 Author
 
